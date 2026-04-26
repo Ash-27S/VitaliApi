@@ -1,0 +1,6 @@
+@VitaliAPI_HostAddress = http://localhost:5193
+
+GET {{VitaliAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
